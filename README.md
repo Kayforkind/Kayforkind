@@ -5,8 +5,7 @@
 **Software that runs in your browser tab or on your local machine — never on our servers.**  
 *Zero uploads · Zero accounts · Zero runtime telemetry · MIT open source*
 
-[![Live Hub](https://img.shields.io/badge/Live_Hub-navigatorslab.com-2dd4bf?style=for-the-badge)](https://navigatorslab.com)
-[![24 Browser Tools](https://img.shields.io/badge/24_Tools-navigatorslab.com%2Ftools-38bdf8?style=for-the-badge)](https://navigatorslab.com/tools/)
+[![Unified Catalog](https://img.shields.io/badge/Catalog-29_Tools_%40_navigatorslab.com-2dd4bf?style=for-the-badge)](https://navigatorslab.com/#catalog)
 [![PDF Studio](https://img.shields.io/badge/PDF_Studio-213★_Flagship-818cf8?style=for-the-badge)](https://navigatorslab.com/pdf-studio/)
 [![Reimagine](https://img.shields.io/badge/Reimagine-17_Directions-f472b6?style=for-the-badge)](https://navigatorslab.com/reimagine/)
 
@@ -15,7 +14,7 @@
 </a>
 <br>
 <b>🎙️ <a href="https://navigatorslab.com/tools/videos/notebooklm-overview.mp4">Watch the NotebookLM Audio/Video Deep Dive</a></b> ·
-<b>🎬 <a href="https://navigatorslab.com/tools/#library">Explore 24 Interactive Tool Videos & Output Examples</a></b>
+<b>🧭 <a href="https://navigatorslab.com/#catalog">Browse All 29 Local Tools &amp; Guides on navigatorslab.com</a></b>
 
 </div>
 
@@ -27,13 +26,28 @@
 |---|---|---|---|
 | 📜 **[PDF Studio](https://github.com/Kayforkind/NavigatorsLab-PDF-Studio)** *(213★)* | Full in-browser PDF editor: edit existing PDF text in place, fill forms, OCR scans, sign, vector-redact, organize pages, diff revisions, and ask on-device AI. | **IN:** Scanned 12-page contract with SSNs<br>**OUT:** In-place edited, vector-redacted, searchable signed PDF | [Live App](https://navigatorslab.com/pdf-studio/) · [▶ Video](https://navigatorslab.com/tools/videos/pdfstudio.mp4) |
 | 🎨 **[reimagine-it](https://github.com/Kayforkind/reimagine-it)** *(92★ · OpenSSF 7.7)* | Content-derived HTML redesign engine & CLI. Rebuilds any HTML page into **17 design directions** from the nouns, dates, numbers, and colors already in your markup. | **IN:** Raw, unstyled HTML report or gov page<br>**OUT:** 17 redesigned HTML pages (Infographic, 3D, Editorial...) | [Playground](https://navigatorslab.com/reimagine/) · [▶ Video](https://navigatorslab.com/tools/videos/reimagine.mp4) |
-| 🧭 **[NavigatorsLab Tools](https://github.com/Kayforkind/NavigatorsLab-Tools)** | **24 local-first browser utilities & projects** under `CSP: default-src 'none'`, plus a stateless MCP server (`POST /tools/mcp`). | **IN:** Vacation photos, 16 MB scans, receipts, NDAs<br>**OUT:** Stripped JPEGs, ≤300 KB images, `expenses.csv`, signed PDFs | [Launch Hub](https://navigatorslab.com/tools/) · [▶ Video](https://navigatorslab.com/tools/videos/notebooklm-overview.mp4) |
+| 🧭 **[NavigatorsLab Tools](https://github.com/Kayforkind/NavigatorsLab-Tools)** | **22 local-first utilities & Dev/QA sandboxes** under strict client-side CSP, plus a stateless MCP server (`POST /tools/mcp`). | **IN:** Photos, traces, webhooks, SQL, receipts, NDAs<br>**OUT:** Clean JPEGs, bug receipts, `expenses.csv`, signed PDFs | [Catalog](https://navigatorslab.com/#catalog) · [▶ Video](https://navigatorslab.com/tools/videos/notebooklm-overview.mp4) |
 | 🩺 **[Design Health Action](https://github.com/Kayforkind/design-health-action)** | **18 deterministic HTML/CSS design-quality checks** for GitHub Actions across typography, palette, motion, content, structure, and performance. | **IN:** `dist/**/*.html` in Pull Request<br>**OUT:** 18/18 deterministic Pass/Fail CI verdict in <2s | [GitHub Action](https://github.com/Kayforkind/design-health-action) · [▶ Video](https://navigatorslab.com/tools/videos/designhealth.mp4) |
 | 🕵️ **[liecatchers](https://github.com/Kayforkind/liecatchers)** | Post-run verification CLI for coding agents. **10 workspace sensors** audit declared commands, git diffs, lockfiles, and handoffs. | **IN:** Agent claims *"All done & tested!"*<br>**OUT:** Cryptographically signed `RECEIPT.json` proof | [GitHub Repo](https://github.com/Kayforkind/liecatchers) · [▶ Video](https://navigatorslab.com/tools/videos/liecatchers.mp4) |
 | 🔪 **[Skill Slice](https://github.com/Kayforkind/skill-slice)** | Copy **one Read-verified skill folder** at a time (`npx skills add ... --skill <name>`) for Cursor, Claude, and `agentskills.io` hosts. | **IN:** Need one verified debugging/testing skill<br>**OUT:** Single verified `SKILL.md` slice installed | [Explorer](https://kayforkind.github.io/skill-slice/) · [▶ Video](https://navigatorslab.com/tools/videos/skillslice.mp4) |
 | 📚 **[Book Guide MCP](https://github.com/Kayforkind/book-guide-mcp)** | Local-first Python MCP server over `stdio` turning your personal book library into agent-callable citations, playbooks, and Socratic tutors. | **IN:** Local EPUB/PDF/MD technical library<br>**OUT:** Chapter/page locators + executable playbooks | [Docs & Site](https://kayforkind.github.io/book-guide-mcp/) · [▶ Video](https://navigatorslab.com/tools/videos/bookguide.mp4) |
 | 📡 **[Data Insights](https://github.com/Kayforkind/data-insights)** | Founder intelligence platform synthesizing public tech, security, and research signals into daily **5W1H** briefs and weekly reports. | **IN:** Public RSS/API feeds across tech & security<br>**OUT:** Daily 5W1H brief, weekly PDF & agent JSON API | [Docs & Site](https://kayforkind.github.io/data-insights/) · [▶ Video](https://navigatorslab.com/tools/videos/datainsights.mp4) |
 | 🪓 **[Iron Axe: Legacy](https://github.com/Kayforkind/iron-axe-legacy)** | Original side-scrolling arcade beat 'em up built in **Godot 4** with combos, throws, elevation lanes, and team magic. | **IN:** Gamepad/keyboard combat input in Godot 4.3+<br>**OUT:** 60 FPS arcade action with 100% original art | [Project Page](https://kayforkind.github.io/iron-axe-legacy/) · [▶ Video](https://navigatorslab.com/tools/videos/ironaxe.mp4) |
+
+---
+
+## 🧪 Wave 1 — Testing & QA Cleanroom Sandboxes (`CSP: script-src 'self'`)
+
+Every Dev & QA instrument runs deterministically in browser tab RAM and standalone Node (`require('./logic.js')`), complete with interactive demos and downloadable JSON receipts:
+
+| Sandbox | Concrete Input → Output Example | Live App & Guide | Links |
+|---|---|---|---|
+| 🛰️ **Playwright Trace Forensics** | `checkout-e2e-trace.json` → Pre-hydration dead clicks, 5xx waterfall & ARIA `getByRole()` rewrites | [Launch](https://navigatorslab.com/tools/playwrighttrace.html) · [Guide](https://navigatorslab.com/apps/playwright-trace-forensics/) | [▶ Video](https://navigatorslab.com/tools/videos/playwrighttrace.mp4) · [Repo](https://github.com/Kayforkind/NavigatorsLab-Playwright-Trace-Forensics) |
+| ♿ **A11y Tree Diff** | Baseline vs PR ARIA snapshot → Stripped labels, role demotions & `tabIndex=-1` keyboard lockouts caught | [Launch](https://navigatorslab.com/tools/a11ytreediff.html) · [Guide](https://navigatorslab.com/apps/a11y-tree-diff/) | [▶ Video](https://navigatorslab.com/tools/videos/a11ytreediff.mp4) · [Repo](https://github.com/Kayforkind/NavigatorsLab-A11y-Tree-Diff) |
+| 🔐 **Webhook & Idempotency Harness** | Delivery retry register → Double-billing locks, 300s skew breaches & stale event overwrites blocked | [Launch](https://navigatorslab.com/tools/webhookharness.html) · [Guide](https://navigatorslab.com/apps/webhook-idempotency/) | [▶ Video](https://navigatorslab.com/tools/videos/webhookharness.mp4) · [Repo](https://github.com/Kayforkind/NavigatorsLab-Webhook-Idempotency) |
+| 🏗️ **Migration Rig** | SQL up/down migrations → `ACCESS EXCLUSIVE` write locks & SHA-256 rollback drift flagged | [Launch](https://navigatorslab.com/tools/migrationrig.html) · [Guide](https://navigatorslab.com/apps/migration-rig/) | [▶ Video](https://navigatorslab.com/tools/videos/migrationrig.mp4) · [Repo](https://github.com/Kayforkind/NavigatorsLab-Migration-Rig) |
+| 📐 **Contract Harness** | Consumer vs Provider JSON schemas → Silent renames, narrowed enums & wire type breaks isolated | [Launch](https://navigatorslab.com/tools/contractharness.html) · [Guide](https://navigatorslab.com/apps/contract-harness/) | [▶ Video](https://navigatorslab.com/tools/videos/contractharness.mp4) · [Repo](https://github.com/Kayforkind/NavigatorsLab-Contract-Harness) |
+| 📡 **Flake Radar** | CI run history or JUnit XML → Transition entropy polar radar, retry masks & 14d quarantine SLAs | [Launch](https://navigatorslab.com/tools/flakeradar.html) · [Guide](https://navigatorslab.com/apps/flake-radar/) | [▶ Video](https://navigatorslab.com/tools/videos/flakeradar.mp4) · [Repo](https://github.com/Kayforkind/NavigatorsLab-Flake-Radar) |
 
 ---
 
